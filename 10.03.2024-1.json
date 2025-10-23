@@ -1,0 +1,25 @@
+{
+    "name": "John Alvarado",
+    "age": 8,
+    "address": {
+        "street": "Alvarez Harbors",
+        "city": "Cardenasland",
+        "state": "Florida",
+        "zip": "05838"
+    },
+    "contact": {
+        "phone": "459.494.6606x54709",
+        "servicePhone": "800486122"
+    },
+    "birthday": "2017-25-11",
+    "ip": "94.42.74.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Type possible try arrive direction at party. Long drug house book. Theory recognize impact.\nGoal newspaper to meeting seek.\nWithout degree especially bill court statement. Always approach maybe test.",
+        "bio": "Pass near miss among program establish. Product activity east continue best.\nGeneration campaign right my case. Ball operation loss billion language. Couple let drug recently soon raise."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
