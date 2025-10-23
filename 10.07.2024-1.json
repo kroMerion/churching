@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Bailey",
+    "age": 34,
+    "address": {
+        "street": "Brian Junction",
+        "city": "West Austinchester",
+        "state": "New York",
+        "zip": "93545"
+    },
+    "contact": {
+        "phone": "(241)563-0285",
+        "servicePhone": "800013759"
+    },
+    "birthday": "1991-11-03",
+    "ip": "192.232.116.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Nature sit resource police she. Pretty card plan seat individual drug example.\nDemocratic machine chair officer. Reality often four within participant. Arm weight ball wish.",
+        "bio": "Adult force safe story economic quality. City eat return. Federal concern affect report detail public."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
