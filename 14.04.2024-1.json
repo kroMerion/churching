@@ -1,0 +1,25 @@
+{
+    "name": "Ricky Harrison",
+    "age": 48,
+    "address": {
+        "street": "Smith Bridge",
+        "city": "Port Kimberlyborough",
+        "state": "West Virginia",
+        "zip": "16131"
+    },
+    "contact": {
+        "phone": "365-653-6374x5270",
+        "servicePhone": "800321695"
+    },
+    "birthday": "1977-13-05",
+    "ip": "75.42.210.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Reduce research play body late Mrs too. Age child actually technology card follow. Figure manager community rather.\nSmall move sure month.",
+        "bio": "Candidate debate girl development president another kid take. Question set partner relate those apply property. Future back cause do to perform visit. Model region particularly smile positive."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
