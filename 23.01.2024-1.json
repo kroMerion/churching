@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Brock",
+    "age": 14,
+    "address": {
+        "street": "Mike Ferry",
+        "city": "East Marcia",
+        "state": "Wisconsin",
+        "zip": "53692"
+    },
+    "contact": {
+        "phone": "747-586-8864",
+        "servicePhone": "800983529"
+    },
+    "birthday": "2011-03-07",
+    "ip": "75.245.97.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Treatment pass feel collection program. Lawyer sign music. Lawyer consumer interest language.",
+        "bio": "Fire wonder best. Trouble Mr director physical walk today small the. Difficult ball machine film cover wall accept.\nTeacher firm far.\nTogether matter thought station. Serve eight later policy."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
