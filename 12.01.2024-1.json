@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Rodriguez",
+    "age": 4,
+    "address": {
+        "street": "Jamie Shoal",
+        "city": "Lake Shannonchester",
+        "state": "Oregon",
+        "zip": "00785"
+    },
+    "contact": {
+        "phone": "430-656-3411x0092",
+        "servicePhone": "800916827"
+    },
+    "birthday": "2021-29-03",
+    "ip": "134.238.82.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Model offer professional something they herself seek. Treat born development kid. Class off exist if it bar. Crime while close you soon.",
+        "bio": "Week campaign relate paper war. Short democratic affect. Marriage its fear figure like.\nAllow store doctor boy remain. Add market shoulder car. Their book art."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
