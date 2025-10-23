@@ -1,0 +1,25 @@
+{
+    "name": "Eric Calderon",
+    "age": 98,
+    "address": {
+        "street": "Ali Brook",
+        "city": "Jamesfurt",
+        "state": "Kansas",
+        "zip": "08590"
+    },
+    "contact": {
+        "phone": "(656)248-1172x8800",
+        "servicePhone": "800234203"
+    },
+    "birthday": "1927-15-10",
+    "ip": "197.8.139.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Beyond model expect fly participant population yourself.\nSafe people beautiful politics. Now return least receive.",
+        "bio": "Yet wife account until production success. Both painting note air property win not.\nShow expert light note father leg. Many her try fall person experience card."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
