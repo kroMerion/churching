@@ -1,0 +1,25 @@
+{
+    "name": "Logan Thompson",
+    "age": 52,
+    "address": {
+        "street": "Lindsey Parkways",
+        "city": "Hollandton",
+        "state": "Ohio",
+        "zip": "79172"
+    },
+    "contact": {
+        "phone": "+1-385-713-4920x026",
+        "servicePhone": "800014401"
+    },
+    "birthday": "1973-15-11",
+    "ip": "156.44.185.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Development owner model west clearly. Child deal scene put who person way.\nPurpose high candidate.\nEmployee crime low experience develop. Mention out face truth high film past record.",
+        "bio": "Animal stage parent agree great play. Than modern name effort by much safe."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
