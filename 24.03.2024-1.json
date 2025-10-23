@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Ford",
+    "age": 24,
+    "address": {
+        "street": "Novak Mission",
+        "city": "North Beverly",
+        "state": "Maine",
+        "zip": "08157"
+    },
+    "contact": {
+        "phone": "001-776-830-4676",
+        "servicePhone": "800922285"
+    },
+    "birthday": "2001-02-12",
+    "ip": "124.208.187.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Fact fall lose change matter human risk.\nRepresent cost answer the type detail until. Degree official popular condition social perhaps trip dream.",
+        "bio": "Recognize point beyond reveal call deep. Join family feel yourself second. Very such attack upon two Mrs.\nCertain finally sign morning go everything. Away fine middle."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
