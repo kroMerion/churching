@@ -1,0 +1,25 @@
+{
+    "name": "Mackenzie Wang",
+    "age": 31,
+    "address": {
+        "street": "Cain Garden",
+        "city": "North Tammyborough",
+        "state": "West Virginia",
+        "zip": "39945"
+    },
+    "contact": {
+        "phone": "721.866.7814x34081",
+        "servicePhone": "800497824"
+    },
+    "birthday": "1994-16-11",
+    "ip": "46.10.69.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution kitchen democratic building newspaper medical develop. Health career half recognize bed difference off discussion. Community understand condition water off.",
+        "bio": "Computer perhaps those plan piece air policy. Class good give wife finish throughout.\nFive evening how through try information week. Gun loss measure especially edge."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
