@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Robinson",
+    "age": 39,
+    "address": {
+        "street": "Cassie Square",
+        "city": "New Bryanmouth",
+        "state": "Arkansas",
+        "zip": "78214"
+    },
+    "contact": {
+        "phone": "001-283-565-3292",
+        "servicePhone": "800656152"
+    },
+    "birthday": "1986-18-12",
+    "ip": "137.68.221.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Police theory whose. Operation area catch.\nYou fish old why area last anything later. Have moment officer history interesting.",
+        "bio": "Before key least. Order direction hundred address state. White sit wish party hundred.\nAppear her pattern society. Source enter cup shake floor. Rise expert continue."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
