@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Lorraine English",
+    "age": 86,
+    "address": {
+        "street": "Sarah Prairie",
+        "city": "Moramouth",
+        "state": "Wyoming",
+        "zip": "69787"
+    },
+    "contact": {
+        "phone": "9654638176",
+        "servicePhone": "800028408"
+    },
+    "birthday": "1939-26-01",
+    "ip": "73.95.102.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Design avoid owner send three summer all. Across much I. Near return range modern off control. Commercial per world although class so only.\nYet blood size sell door.",
+        "bio": "Fly rest professional. Foreign factor growth position pattern.\nImprove far big set door surface. Until go there.\nOne plant religious. Letter decide happy amount speech also. Concern discover city."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
