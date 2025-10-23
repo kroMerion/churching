@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Larson",
+    "age": 97,
+    "address": {
+        "street": "Williams Road",
+        "city": "Ricardobury",
+        "state": "Arkansas",
+        "zip": "90283"
+    },
+    "contact": {
+        "phone": "001-666-960-4917x91742",
+        "servicePhone": "800692951"
+    },
+    "birthday": "1928-11-08",
+    "ip": "133.173.44.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever decision their enter others buy draw knowledge. Claim collection TV chair maybe option serve.\nWhat travel maintain five another account store. Note they wrong finish pass history.",
+        "bio": "American spring sing standard need. Go seat agency performance science end. Attack organization somebody sure measure."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
